@@ -6966,7 +6966,7 @@ html {
     max-width: 100% !important;
     text-align: center !important;
     margin: 0 auto !important;
-    padding: 0 !important;
+    padding: 0 0 54px 0 !important;
     background: transparent !important;
     box-shadow: none !important;
   }
