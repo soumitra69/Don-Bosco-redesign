@@ -8405,7 +8405,7 @@ body.slm-lock {
     aspect-ratio: auto !important;
     min-height: 0 !important;
     max-height: none !important;
-    height: calc(56.25vw + 186px) !important;
+    height: calc(56.25vw + 215px) !important;
   }
 
   .hero-stage .hero-content-container {
@@ -8421,7 +8421,7 @@ body.slm-lock {
 /* Mobile hero: height follows each slide's own photo ratio (JS sets --hero-img-h) */
 @media (max-width: 768px) {
   .hero-stage .hero-stage-media-wrap {
-    height: calc(var(--hero-img-h, 56.25vw) + 186px) !important;
+    height: calc(var(--hero-img-h, 56.25vw) + 215px) !important;
     transition: height 0.35s ease;
   }
 
